@@ -1,0 +1,8 @@
+{
+  "app_name": "menu_dashboard",
+  "latest_version": "v3.2.0",
+  "released_at": "2026-02-15",
+  "zip_url": "https://github.com/GxiHub/menu-dashboard-releases/releases/download/v3.2.0/menu_dashboard_v3.2.0.zip",
+  "sha256": "PUT_SHA256_HERE",
+  "notes": "Initial OTA release"
+}
